@@ -1,0 +1,31 @@
+<?php
+/**
+ * Ajax handler class.
+ *
+ * @package WKPL\Classes
+ */
+
+namespace WKPL;
+
+defined( 'ABSPATH' ) || exit;
+
+/**
+ * This class is used to handle AJAX requests.
+ */
+class Ajax {
+
+	/**
+	 * Constructor.
+	 */
+	public function __construct() {
+		$this->init_hooks();
+	}
+
+	/**
+	 * Initialize hooks.
+	 *
+	 * @return void
+	 */
+	private function init_hooks() {
+	}
+}
